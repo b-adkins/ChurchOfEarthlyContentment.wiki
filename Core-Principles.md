@@ -5,3 +5,5 @@
 5. The right of conscience and the use of the democratic process within our congregations and in society at large
 6. The goal of world community with peace, liberty, and justice for all
 7. Respect for the interdependent web of all existence of which we are a part
+
+[Source](https://www.uua.org/beliefs/what-we-believe/principles)
